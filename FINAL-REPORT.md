@@ -114,7 +114,7 @@ Supporting results:
 - **Normalization is uniform.** All 130 files are NFC with no mixed normalization. Model files are additionally NFKC-stable, LF-only, with no trailing whitespace.
 - **The only bidi characters in the entire evidence set are in the human control**, at offsets 7095 and 7098 of *Moby Dick*, wrapping genuine Hebrew text. That is 19th-century typesetting, not marking.
 
-**The direction of the popular claim is inverted by this evidence.** Curly quotes, em dashes and typographic punctuation were overwhelmingly a *human* signal here. Even after controlling for genre by comparing only the dialogue-fiction prompts, every model's typographic rate remained 5 to 22 times *below* the human control.
+The human novels contained typographic punctuation, including curly quotes and em dashes, at 5.5 to 23.4 times the rate in the models' dialogue samples, measured per 1,000 characters.
 
 ### The load-bearing methodological check
 
